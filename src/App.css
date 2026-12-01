@@ -3842,3 +3842,265 @@
 .road-voltar:hover {
   background: rgba(245, 244, 237, 0.12);
 }
+
+/* RESPONSIVIDADE — SLIDES 1 A 4 */
+@media (max-width: 768px) {
+
+  /* SLIDE 1 — CAPA */
+  .slide-capa {
+    min-height: 100vh;
+    height: auto;
+    padding: 28px 20px 110px;
+    overflow: visible;
+  }
+
+  .capa-conteudo {
+    gap: 24px;
+  }
+
+  .lista-integrantes {
+    grid-template-columns: 1fr;
+  }
+
+  /* SLIDE 2 — DIAGNÓSTICO */
+  .slide-diagnostico {
+    min-height: 100vh;
+    height: auto;
+    padding: 28px 20px 110px;
+    overflow: visible;
+  }
+
+  .diagnostico-conteudo {
+    grid-template-columns: 1fr;
+  }
+
+  .dado-estatistico {
+    min-height: auto;
+  }
+
+  /* SLIDE 3 — EMPATIA */
+  .slide-empatia {
+    min-height: 100vh;
+    height: auto;
+    padding: 28px 20px 110px;
+    overflow: visible;
+  }
+
+  .empatia-conteudo {
+    grid-template-columns: 1fr;
+  }
+
+  .jornada-linha {
+    flex-direction: column;
+  }
+
+  /* SLIDE 4 — ECOSSISTEMA */
+  .slide-ecossistema {
+    min-height: 100vh;
+    height: auto;
+    padding: 28px 20px 110px;
+    overflow: visible;
+  }
+
+  .atores-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .matriz {
+    grid-template-columns: 1fr;
+  }
+
+  /* NAVEGAÇÃO */
+  .navegacao-slides {
+    max-width: 94vw;
+    width: max-content;
+    gap: 8px;
+    padding: 8px 12px;
+  }
+}
+
+
+/* AJUSTE RESPONSIVO — SLIDE 03 */
+
+@media (max-width: 768px) {
+
+  .slide-empatia {
+    min-height: 100vh;
+    height: auto;
+    padding: 28px 20px 120px;
+    gap: 18px;
+    overflow: visible;
+  }
+
+  .empatia-topo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .empatia-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .empatia-coluna {
+    width: 100%;
+  }
+
+  .persona-card,
+  .csd-card,
+  .jornada-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .csd-card {
+    flex: none;
+  }
+
+  .jornada-linha {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    margin: 20px 0;
+  }
+
+  .jornada-etapa p {
+    min-height: auto;
+  }
+
+  .jornada-seta {
+    transform: rotate(90deg);
+    margin: 0 auto;
+  }
+
+  .pov-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    margin-top: 0;
+  }
+
+  .pov-cabecalho {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .empatia-rodape {
+    flex-direction: column;
+    margin-top: 0;
+    gap: 8px;
+  }
+}
+
+/* SLIDE 12 - AJUSTE VISUAL FINAL */
+
+.slide-roadmap {
+  justify-content: flex-start;
+  padding: 35px 4% 65px;
+  gap: 30px;
+}
+
+/* CABEÇALHO */
+
+.road-header {
+  gap: 8px;
+}
+
+.road-selo {
+  font-size: 13px;
+}
+
+.road-header h1 {
+  font-size: 48px;
+}
+
+.road-header p {
+  font-size: 18px;
+}
+
+/* LINHA DO TEMPO */
+
+.road-timeline {
+  align-items: stretch;
+  gap: 14px;
+}
+
+.road-fase {
+  min-height: 230px;
+  padding: 24px;
+  gap: 12px;
+  border: 1px solid #dce5d9;
+  border-radius: 18px;
+}
+
+.road-numero {
+  width: 45px;
+  height: 45px;
+  font-size: 19px;
+}
+
+.road-periodo {
+  font-size: 14px;
+}
+
+.road-fase h2 {
+  font-size: 25px;
+}
+
+.road-fase p {
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.road-seta {
+  align-self: center;
+  font-size: 27px;
+}
+
+/* RISCO E CONTINGÊNCIA */
+
+.road-risco {
+  padding: 24px;
+  gap: 22px;
+}
+
+.road-risco span,
+.road-contingencia strong {
+  font-size: 13px;
+}
+
+.road-risco h2 {
+  font-size: 22px;
+}
+
+.road-contingencia p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* FECHAMENTO */
+
+.road-fechamento {
+  padding: 24px 28px;
+}
+
+.road-fechamento h2 {
+  font-size: 34px;
+}
+
+.road-fechamento p {
+  font-size: 18px;
+}
+
+/* RODAPÉ */
+
+.road-footer {
+  margin-top: auto;
+  font-size: 13px;
+}
+
+.road-footer small {
+  font-size: 12px;
+}
