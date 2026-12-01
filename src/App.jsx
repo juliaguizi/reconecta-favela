@@ -293,7 +293,7 @@ function SlideEcossistema() {
       <header className="ecossistema-topo">
         <div>
           <span className="tag-descoberta">PROCESSO EMPREENDEDOR • STAKEHOLDERS</span>
-          <h1>Ecossistema & mapa de influenciadores</h1>
+          <h1>Ecossistema & Stakeholders</h1>
           <p>Quem participa, quem financia e quem torna a operação possível?</p>
         </div>
         <span className="numero-slide">A3 / 04</span>
@@ -707,113 +707,79 @@ function SlideAplicativo() {
   );
 }
 
-function SlideModeloNegocio() {
-  const blocos = [
-    {
-      titulo: "Parceiros-chave",
-      icone: "🤝",
-      texto: "Prefeitura, zeladoria urbana, lideranças comunitárias e apoiadores ESG."
-    },
-    {
-      titulo: "Atividades-chave",
-      icone: "⚙️",
-      texto: "Registro, organização, acompanhamento e comunicação das ocorrências."
-    },
-    {
-      titulo: "Recursos-chave",
-      icone: "💻",
-      texto: "Aplicativo, infraestrutura digital, equipe técnica e rede de parceiros."
-    },
-    {
-      titulo: "Proposta de valor",
-      icone: "🌱",
-      texto: "Conectar moradores e responsáveis pela zeladoria, facilitando o registro e acompanhamento do descarte irregular."
-    },
-    {
-      titulo: "Relacionamento",
-      icone: "💬",
-      texto: "Comunicação transparente, acompanhamento e participação comunitária."
-    },
-    {
-      titulo: "Canais",
-      icone: "📱",
-      texto: "Aplicativo, divulgação comunitária e canais institucionais."
-    },
-    {
-      titulo: "Segmentos de clientes",
-      icone: "🏛️",
-      texto: "Prefeituras e órgãos públicos responsáveis pela gestão urbana."
-    },
-    {
-      titulo: "Estrutura de custos",
-      icone: "📉",
-      texto: "Desenvolvimento, hospedagem, manutenção, suporte e divulgação."
-    },
-    {
-      titulo: "Fontes de receita",
-      icone: "💰",
-      texto: "Contrato mensal de serviço com prefeitura ou órgão público."
-    }
-  ];
 
+function SlideModeloNegocio() {
   return (
     <main className="slide-modelo">
       <header className="modelo-cabecalho">
-        <div>
-          <span className="modelo-tag">BUSINESS MODEL CANVAS • 5W2H</span>
-          <h1>Modelo de negócio</h1>
-          <p>Como o REConecta Favela se sustenta?</p>
-        </div>
-        <span className="modelo-numero">A3 / 07</span>
+        <h1>SLIDE 07 · BUSINESS MODEL CANVAS (9 BLOCOS)</h1>
+        <span className="modelo-numero">30s</span>
       </header>
 
       <section className="modelo-grid">
-        {blocos.map((bloco, index) => (
-          <article
-            className={`modelo-bloco modelo-bloco-${index + 1}`}
-            key={bloco.titulo}
-          >
-            <span className="modelo-icone">{bloco.icone}</span>
-            <h2>{bloco.titulo}</h2>
-            <p>{bloco.texto}</p>
-          </article>
-        ))}
+        <article className="modelo-bloco parceiros">
+          <h2>PARCEIROS-CHAVE</h2>
+          <p>• Prefeitura e órgãos públicos</p>
+          <p>• Lideranças comunitárias</p>
+          <p>• Apoiadores ESG</p>
+        </article>
+
+        <article className="modelo-bloco atividades">
+          <h2>ATIVIDADES-CHAVE</h2>
+          <p>• Registro e acompanhamento</p>
+          <p>• Organização das ocorrências</p>
+          <p>• Comunicação com responsáveis</p>
+        </article>
+
+        <article className="modelo-bloco recursos">
+          <h2>RECURSOS-CHAVE</h2>
+          <p>• Aplicativo e equipe técnica</p>
+          <p>• Infraestrutura digital</p>
+          <p>• Rede de parceiros</p>
+        </article>
+
+        <article className="modelo-bloco proposta">
+          <h2>PROPOSTA DE VALOR</h2>
+          <p>• Registro do descarte irregular</p>
+          <p>• Transparência e acompanhamento</p>
+          <p>• Participação comunitária</p>
+        </article>
+
+        <article className="modelo-bloco relacionamento">
+          <h2>RELACIONAMENTO</h2>
+          <p>• Suporte e feedback</p>
+          <p>• Comunicação local</p>
+          <p>• Participação comunitária</p>
+        </article>
+
+        <article className="modelo-bloco canais">
+          <h2>CANAIS</h2>
+          <p>• Aplicativo REConecta</p>
+          <p>• Divulgação comunitária</p>
+          <p>• Canais institucionais</p>
+        </article>
+
+        <article className="modelo-bloco segmentos">
+          <h2>SEGMENTO DE CLIENTES</h2>
+          <p><strong>B2G:</strong> Prefeituras e órgãos públicos</p>
+          <p><strong>B2C:</strong> Moradores e comunidade</p>
+          <p><strong>B2C (Consumidores):</strong> Usuários e voluntários</p>
+        </article>
+
+        <article className="modelo-bloco custos">
+          <h2>ESTRUTURA DE CUSTOS (COMO SÃO DEFINIDOS?)</h2>
+          <p>• Custos: Recursos técnicos e humanos para operação</p>
+          <p>• Gastos variáveis: divulgação e suporte</p>
+          <p>• Fontes de equilíbrio: sustentabilidade do projeto</p>
+        </article>
+
+        <article className="modelo-bloco receitas">
+          <h2>FONTES DE RECEITA (COMO SÃO DEFINIDAS?)</h2>
+          <p>• Mensalidade: Serviço B2G por estabelecimento público</p>
+          <p>• Taxa de transação: não aplicável ao modelo atual</p>
+          <p>• Receita: Contrato-piloto ou parceria institucional</p>
+        </article>
       </section>
-
-      <section className="modelo-economia">
-        <div className="modelo-economia-titulo">
-          <span>LOGICA ECONÔMICA</span>
-          <h2>Receita x Custos</h2>
-        </div>
-
-        <div className="modelo-financeiro">
-          <article className="modelo-financeiro-card receita">
-            <small>RECEITA MENSAL</small>
-            <strong>R$ 4.500</strong>
-            <span>Contrato piloto ilustrativo</span>
-          </article>
-
-          <span className="modelo-operacao">−</span>
-
-          <article className="modelo-financeiro-card custo">
-            <small>CUSTOS MENSAIS</small>
-            <strong>R$ 2.700</strong>
-            <span>Operação estimada</span>
-          </article>
-
-          <span className="modelo-operacao">=</span>
-
-          <article className="modelo-financeiro-card resultado">
-            <small>RESULTADO OPERACIONAL</small>
-            <strong>R$ 1.800</strong>
-            <span>Margem estimada de 40%</span>
-          </article>
-        </div>
-      </section>
-
-      <p className="modelo-aviso">
-        Valores hipotéticos para simulação. Receita e custos ainda não validados.
-      </p>
 
       <footer className="modelo-rodape">
         GTECH • REConecta Favela • USJT 2026/2
@@ -823,12 +789,13 @@ function SlideModeloNegocio() {
 }
 
 
+
 function SlideODS() {
   return (
     <section className="slide slide-ods">
       <header className="ods-header">
         <span className="ods-selo">RECONecta · AGENDA 2030</span>
-        <h1>Impacto com metas.</h1>
+        <h1>Compromisso ODS da ONU.</h1>
         <p>Compromissos alinhados aos Objetivos de Desenvolvimento Sustentável</p>
       </header>
 
@@ -1035,7 +1002,7 @@ function SlideCompetitividade() {
       <div className="swot-grid">
         <article className="swot-card swot-forcas">
           <span className="swot-letra">S</span>
-          <h2>Forças</h2>
+          <h2>Forças (Strengths)</h2>
           <ul>
             <li>Informações centralizadas.</li>
             <li>Acompanhamento das ocorrências.</li>
@@ -1045,7 +1012,7 @@ function SlideCompetitividade() {
 
         <article className="swot-card swot-fraquezas">
           <span className="swot-letra">W</span>
-          <h2>Fraquezas</h2>
+          <h2>Fraquezas (Weaknesses)</h2>
           <ul>
             <li>Dependência de parceiros.</li>
             <li>Necessidade de adesão dos moradores.</li>
@@ -1055,7 +1022,7 @@ function SlideCompetitividade() {
 
         <article className="swot-card swot-oportunidades">
           <span className="swot-letra">O</span>
-          <h2>Oportunidades</h2>
+          <h2>Oportunidades (Opportunities)</h2>
           <ul>
             <li>Parcerias com prefeituras.</li>
             <li>Apoio de iniciativas ESG.</li>
@@ -1065,7 +1032,7 @@ function SlideCompetitividade() {
 
         <article className="swot-card swot-ameacas">
           <span className="swot-letra">T</span>
-          <h2>Ameaças</h2>
+          <h2>Ameaças (Threats)</h2>
           <ul>
             <li>Concorrentes com mais recursos.</li>
             <li>Baixa adesão da comunidade.</li>
@@ -1223,86 +1190,115 @@ function SlideValidacao() {
 
 
 function SlideRoadmap() {
+  const [mostrarEncerramento, setMostrarEncerramento] = useState(false);
+
   return (
     <section className="slide slide-roadmap">
-      <header className="road-header">
-        <span className="road-selo">
-          RECONecta · PRÓXIMOS PASSOS
-        </span>
-        <h1>Do projeto à transformação.</h1>
-        <p>Roadmap de implantação · Planejamento executivo</p>
-      </header>
 
-      <div className="road-timeline">
-        <article className="road-fase">
-          <div className="road-numero">01</div>
-          <span className="road-periodo">0–3 MESES</span>
-          <h2>Piloto</h2>
-          <p>
-            Testar em um território, validar o uso e
-            acompanhar as primeiras ocorrências.
-          </p>
-        </article>
+      {!mostrarEncerramento ? (
+        <>
+          <header className="road-header">
+            <span className="road-selo">
+              RECONecta · PRÓXIMOS PASSOS
+            </span>
+            <h1>Do projeto à transformação.</h1>
+            <p>Roadmap de implantação · Planejamento executivo</p>
+          </header>
 
-        <div className="road-seta">→</div>
+          <div className="road-timeline">
+            <article className="road-fase">
+              <div className="road-numero">01</div>
+              <span className="road-periodo">0–3 MESES</span>
+              <h2>Piloto</h2>
+              <p>
+                Testar em um território, validar o uso e
+                acompanhar as primeiras ocorrências.
+              </p>
+            </article>
 
-        <article className="road-fase">
-          <div className="road-numero">02</div>
-          <span className="road-periodo">4–8 MESES</span>
-          <h2>Expansão</h2>
-          <p>
-            Ampliar a participação comunitária,
-            ajustar o aplicativo e fortalecer parcerias.
-          </p>
-        </article>
+            <div className="road-seta">→</div>
 
-        <div className="road-seta">→</div>
+            <article className="road-fase">
+              <div className="road-numero">02</div>
+              <span className="road-periodo">4–8 MESES</span>
+              <h2>Expansão</h2>
+              <p>
+                Ampliar a participação comunitária,
+                ajustar o aplicativo e fortalecer parcerias.
+              </p>
+            </article>
 
-        <article className="road-fase">
-          <div className="road-numero">03</div>
-          <span className="road-periodo">9–12 MESES</span>
-          <h2>Escala</h2>
-          <p>
-            Replicar o modelo em novos territórios
-            e consolidar a operação.
-          </p>
-        </article>
-      </div>
+            <div className="road-seta">→</div>
 
-      <div className="road-risco">
-        <div>
-          <span>RISCO OPERACIONAL</span>
-          <h2>Baixa adesão de moradores e parceiros.</h2>
+            <article className="road-fase">
+              <div className="road-numero">03</div>
+              <span className="road-periodo">9–12 MESES</span>
+              <h2>Escala</h2>
+              <p>
+                Replicar o modelo em novos territórios
+                e consolidar a operação.
+              </p>
+            </article>
+          </div>
+
+          <div className="road-risco">
+            <div>
+              <span>RISCO OPERACIONAL</span>
+              <h2>Baixa adesão de moradores e parceiros.</h2>
+            </div>
+
+            <div className="road-contingencia">
+              <strong>PLANO DE CONTINGÊNCIA</strong>
+              <p>
+                Mobilização com lideranças locais,
+                atendimento telefônico e melhorias
+                baseadas nos feedbacks.
+              </p>
+            </div>
+          </div>
+
+          <div className="road-proximo">
+            <span>RECONecta FAVELA · GTECH</span>
+            <button onClick={() => setMostrarEncerramento(true)}>
+              Concluir apresentação →
+            </button>
+          </div>
+
+          <footer className="road-footer">
+            PITCH · 5:00
+            <small>
+              Cronograma proposto · Sujeito à validação e disponibilidade de recursos.
+            </small>
+          </footer>
+        </>
+      ) : (
+        <div className="road-tela-final">
+          <span className="road-selo">
+            RECONecta FAVELA · GTECH
+          </span>
+
+          <div className="road-final-centro">
+            <p>UM FUTURO MAIS LIMPO COMEÇA COM A PARTICIPAÇÃO DE TODOS.</p>
+
+            <h1>Conectar pessoas.<br />
+              Transformar territórios.
+            </h1>
+
+            <div className="road-linha"></div>
+
+            <h2>OBRIGADA!</h2>
+            <span>PERGUNTAS?</span>
+          </div>
+
+          <button
+            className="road-voltar"
+            onClick={() => setMostrarEncerramento(false)}
+          >
+            ← Voltar ao roadmap
+          </button>
         </div>
+      )}
 
-        <div className="road-contingencia">
-          <strong>PLANO DE CONTINGÊNCIA</strong>
-          <p>
-            Mobilização com lideranças locais,
-            atendimento telefônico e melhorias
-            baseadas nos feedbacks.
-          </p>
-        </div>
-      </div>
-
-      <div className="road-fechamento">
-        <span>RECONecta FAVELA · GTECH</span>
-        <h2>Conectar pessoas. Transformar territórios.</h2>
-        <p>
-          Nossa proposta transforma informação em
-          articulação e articulação em impacto territorial.
-        </p>
-        <div className="road-obrigado">
-          OBRIGADO · ESTAMOS PRONTOS PARA AS PERGUNTAS DA BANCA.
-        </div>
-      </div>
-
-      <footer className="road-footer">
-        PITCH ENCERRADO · 5:00
-        <small>
-          Cronograma proposto · Sujeito à validação e disponibilidade de recursos.
-        </small>
-      </footer>
     </section>
   );
 }
